@@ -1,0 +1,5 @@
+image,yellow,green,detected,default_params_detected,ground_truth,error,abs_error_pct,watershed_regions,rejected_regions
+lemon_tree1_6a924bd59d867.jpg,6,1,7,7,,,,15,8
+lemon_tree2_6a924be2db8e0.jpg,26,0,26,29,,,,43,17
+lemon_tree3_6a924bf555b84.jpg,14,0,14,42,,,,30,16
+lemon_tree4_6a924c044eed2.jpg,166,0,166,133,,,,285,119

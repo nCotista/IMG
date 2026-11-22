@@ -1,0 +1,50 @@
+{
+  "description": "Explicit user review from 2026-11-16. Coordinates anchor the corrections to this automatic run. No claim of automatic improvement or complete verification.",
+  "images": [
+    {
+      "image": "lemon_tree2_6a924be2db8e0.jpg",
+      "image_sha256": "d058bdeeebb41d129efddff4b58c401a516ef8c47c9493dd7d3b09a7e1c48100",
+      "metrics_sha256": "c01a1cfcbd6ed9a3a3e0495d38e197392879deaff164b2c9df0b11eef335d76b",
+      "user_reported_count": 26,
+      "corrections": [
+        {
+          "source_id": 19,
+          "action": "reject",
+          "reason": "User identifies this region as a leaf."
+        },
+        {
+          "source_id": 26,
+          "action": "reject",
+          "reason": "User identifies this region as a leaf."
+        },
+        {
+          "source_id": 15,
+          "action": "split",
+          "points": [
+            [
+              296,
+              180
+            ],
+            [
+              276,
+              141
+            ]
+          ],
+          "reason": "User identifies two lemons inside automatic candidate 15; second fruit is partly behind the main fruit."
+        },
+        {
+          "source_id": 22,
+          "action": "add",
+          "points": [
+            [
+              235,
+              253
+            ]
+          ],
+          "reason": "User clarified with a close-up: the missed fruit is ABOVE the earlier marker, behind the leaves above old candidate 22. Retain old 22 and add this fruit; the earlier marker at (231,287) was misplaced."
+        }
+      ],
+      "source_output_dir": "before_automatic_refinement"
+    }
+  ]
+}

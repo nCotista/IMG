@@ -1,0 +1,1695 @@
+{
+  "image": "lemon_tree2_6a924be2db8e0.jpg",
+  "image_sha256": "d058bdeeebb41d129efddff4b58c401a516ef8c47c9493dd7d3b09a7e1c48100",
+  "baseline_source_sha256": "d4192286e6361ec4d53eeb3e4605465f9c50cc3f89065389e831ca0e34addf79",
+  "baseline_configs_sha256": "b8a94126dc4d9e5114bdfe93b48e80bb8440a5b4bf5fb6453117a0c69be0eaf0",
+  "trials": [
+    {
+      "key": "baseline",
+      "label": "ค่ารายภาพก่อนแก้ไขข้อผิดพลาด",
+      "overrides": {},
+      "count": 26,
+      "detections": [
+        {
+          "id": 1,
+          "label": "1",
+          "kind": "yellow",
+          "centroid": [
+            51,
+            7
+          ],
+          "bbox": [
+            45,
+            0,
+            16,
+            19
+          ],
+          "area": 215,
+          "circularity": 0.657,
+          "solidity": 0.895,
+          "aspect_ratio": 1.188
+        },
+        {
+          "id": 2,
+          "label": "2",
+          "kind": "yellow",
+          "centroid": [
+            149,
+            67
+          ],
+          "bbox": [
+            119,
+            39,
+            61,
+            56
+          ],
+          "area": 2486,
+          "circularity": 0.762,
+          "solidity": 0.949,
+          "aspect_ratio": 1.089
+        },
+        {
+          "id": 3,
+          "label": "3",
+          "kind": "yellow",
+          "centroid": [
+            183,
+            21
+          ],
+          "bbox": [
+            158,
+            0,
+            59,
+            51
+          ],
+          "area": 2218,
+          "circularity": 0.715,
+          "solidity": 0.94,
+          "aspect_ratio": 1.157
+        },
+        {
+          "id": 4,
+          "label": "4",
+          "kind": "yellow",
+          "centroid": [
+            214,
+            39
+          ],
+          "bbox": [
+            192,
+            11,
+            43,
+            54
+          ],
+          "area": 1474,
+          "circularity": 0.644,
+          "solidity": 0.894,
+          "aspect_ratio": 1.256
+        },
+        {
+          "id": 5,
+          "label": "5",
+          "kind": "yellow",
+          "centroid": [
+            144,
+            112
+          ],
+          "bbox": [
+            119,
+            94,
+            53,
+            43
+          ],
+          "area": 1679,
+          "circularity": 0.711,
+          "solidity": 0.916,
+          "aspect_ratio": 1.233
+        },
+        {
+          "id": 6,
+          "label": "6",
+          "kind": "yellow",
+          "centroid": [
+            189,
+            62
+          ],
+          "bbox": [
+            179,
+            54,
+            21,
+            23
+          ],
+          "area": 252,
+          "circularity": 0.549,
+          "solidity": 0.801,
+          "aspect_ratio": 1.095
+        },
+        {
+          "id": 7,
+          "label": "7",
+          "kind": "yellow",
+          "centroid": [
+            128,
+            20
+          ],
+          "bbox": [
+            116,
+            9,
+            26,
+            25
+          ],
+          "area": 511,
+          "circularity": 0.78,
+          "solidity": 0.933,
+          "aspect_ratio": 1.04
+        },
+        {
+          "id": 8,
+          "label": "8",
+          "kind": "yellow",
+          "centroid": [
+            320,
+            29
+          ],
+          "bbox": [
+            301,
+            8,
+            35,
+            39
+          ],
+          "area": 833,
+          "circularity": 0.645,
+          "solidity": 0.885,
+          "aspect_ratio": 1.114
+        },
+        {
+          "id": 9,
+          "label": "9",
+          "kind": "yellow",
+          "centroid": [
+            300,
+            53
+          ],
+          "bbox": [
+            288,
+            45,
+            28,
+            19
+          ],
+          "area": 391,
+          "circularity": 0.576,
+          "solidity": 0.843,
+          "aspect_ratio": 1.474
+        },
+        {
+          "id": 10,
+          "label": "10",
+          "kind": "yellow",
+          "centroid": [
+            52,
+            80
+          ],
+          "bbox": [
+            22,
+            47,
+            71,
+            60
+          ],
+          "area": 2383,
+          "circularity": 0.409,
+          "solidity": 0.747,
+          "aspect_ratio": 1.183
+        },
+        {
+          "id": 11,
+          "label": "11",
+          "kind": "yellow",
+          "centroid": [
+            15,
+            107
+          ],
+          "bbox": [
+            7,
+            95,
+            20,
+            28
+          ],
+          "area": 319,
+          "circularity": 0.554,
+          "solidity": 0.822,
+          "aspect_ratio": 1.4
+        },
+        {
+          "id": 12,
+          "label": "12",
+          "kind": "yellow",
+          "centroid": [
+            258,
+            94
+          ],
+          "bbox": [
+            246,
+            81,
+            25,
+            21
+          ],
+          "area": 288,
+          "circularity": 0.492,
+          "solidity": 0.759,
+          "aspect_ratio": 1.19
+        },
+        {
+          "id": 13,
+          "label": "13",
+          "kind": "yellow",
+          "centroid": [
+            190,
+            102
+          ],
+          "bbox": [
+            182,
+            87,
+            17,
+            30
+          ],
+          "area": 258,
+          "circularity": 0.524,
+          "solidity": 0.813,
+          "aspect_ratio": 1.765
+        },
+        {
+          "id": 14,
+          "label": "14",
+          "kind": "yellow",
+          "centroid": [
+            226,
+            138
+          ],
+          "bbox": [
+            205,
+            115,
+            45,
+            48
+          ],
+          "area": 1548,
+          "circularity": 0.787,
+          "solidity": 0.945,
+          "aspect_ratio": 1.067
+        },
+        {
+          "id": 15,
+          "label": "15",
+          "kind": "yellow",
+          "centroid": [
+            289,
+            175
+          ],
+          "bbox": [
+            247,
+            129,
+            82,
+            84
+          ],
+          "area": 4317,
+          "circularity": 0.479,
+          "solidity": 0.852,
+          "aspect_ratio": 1.024
+        },
+        {
+          "id": 16,
+          "label": "16",
+          "kind": "yellow",
+          "centroid": [
+            382,
+            257
+          ],
+          "bbox": [
+            351,
+            230,
+            73,
+            54
+          ],
+          "area": 2625,
+          "circularity": 0.623,
+          "solidity": 0.913,
+          "aspect_ratio": 1.352
+        },
+        {
+          "id": 17,
+          "label": "17",
+          "kind": "yellow",
+          "centroid": [
+            330,
+            235
+          ],
+          "bbox": [
+            309,
+            205,
+            47,
+            58
+          ],
+          "area": 1938,
+          "circularity": 0.687,
+          "solidity": 0.918,
+          "aspect_ratio": 1.234
+        },
+        {
+          "id": 18,
+          "label": "18",
+          "kind": "yellow",
+          "centroid": [
+            287,
+            238
+          ],
+          "bbox": [
+            248,
+            207,
+            65,
+            88
+          ],
+          "area": 2111,
+          "circularity": 0.163,
+          "solidity": 0.584,
+          "aspect_ratio": 1.354
+        },
+        {
+          "id": 19,
+          "label": "19",
+          "kind": "yellow",
+          "centroid": [
+            368,
+            160
+          ],
+          "bbox": [
+            354,
+            152,
+            26,
+            18
+          ],
+          "area": 305,
+          "circularity": 0.672,
+          "solidity": 0.901,
+          "aspect_ratio": 1.444
+        },
+        {
+          "id": 20,
+          "label": "20",
+          "kind": "yellow",
+          "centroid": [
+            160,
+            215
+          ],
+          "bbox": [
+            130,
+            187,
+            65,
+            66
+          ],
+          "area": 2653,
+          "circularity": 0.516,
+          "solidity": 0.796,
+          "aspect_ratio": 1.015
+        },
+        {
+          "id": 21,
+          "label": "21",
+          "kind": "yellow",
+          "centroid": [
+            221,
+            341
+          ],
+          "bbox": [
+            181,
+            323,
+            75,
+            36
+          ],
+          "area": 1645,
+          "circularity": 0.449,
+          "solidity": 0.813,
+          "aspect_ratio": 2.083
+        },
+        {
+          "id": 22,
+          "label": "22",
+          "kind": "yellow",
+          "centroid": [
+            231,
+            309
+          ],
+          "bbox": [
+            205,
+            283,
+            58,
+            54
+          ],
+          "area": 1982,
+          "circularity": 0.503,
+          "solidity": 0.806,
+          "aspect_ratio": 1.074
+        },
+        {
+          "id": 23,
+          "label": "23",
+          "kind": "yellow",
+          "centroid": [
+            180,
+            305
+          ],
+          "bbox": [
+            149,
+            271,
+            59,
+            67
+          ],
+          "area": 2894,
+          "circularity": 0.661,
+          "solidity": 0.917,
+          "aspect_ratio": 1.136
+        },
+        {
+          "id": 24,
+          "label": "24",
+          "kind": "yellow",
+          "centroid": [
+            82,
+            289
+          ],
+          "bbox": [
+            53,
+            260,
+            60,
+            60
+          ],
+          "area": 2628,
+          "circularity": 0.759,
+          "solidity": 0.939,
+          "aspect_ratio": 1.0
+        },
+        {
+          "id": 25,
+          "label": "25",
+          "kind": "yellow",
+          "centroid": [
+            120,
+            320
+          ],
+          "bbox": [
+            95,
+            285,
+            55,
+            66
+          ],
+          "area": 2066,
+          "circularity": 0.606,
+          "solidity": 0.844,
+          "aspect_ratio": 1.2
+        },
+        {
+          "id": 26,
+          "label": "26",
+          "kind": "yellow",
+          "centroid": [
+            113,
+            262
+          ],
+          "bbox": [
+            101,
+            253,
+            27,
+            24
+          ],
+          "area": 360,
+          "circularity": 0.471,
+          "solidity": 0.764,
+          "aspect_ratio": 1.125
+        }
+      ],
+      "image": "output/report_trials/baseline.jpg"
+    },
+    {
+      "key": "color_gate",
+      "label": "เพิ่มเกณฑ์ R/G",
+      "overrides": {
+        "rg_ratio": 1.16,
+        "rg_shadow_ratio": 1.16
+      },
+      "count": 25,
+      "detections": [
+        {
+          "id": 1,
+          "label": "1",
+          "kind": "yellow",
+          "centroid": [
+            51,
+            7
+          ],
+          "bbox": [
+            45,
+            0,
+            15,
+            19
+          ],
+          "area": 212,
+          "circularity": 0.68,
+          "solidity": 0.916,
+          "aspect_ratio": 1.267
+        },
+        {
+          "id": 2,
+          "label": "2",
+          "kind": "yellow",
+          "centroid": [
+            149,
+            67
+          ],
+          "bbox": [
+            119,
+            39,
+            61,
+            56
+          ],
+          "area": 2481,
+          "circularity": 0.771,
+          "solidity": 0.949,
+          "aspect_ratio": 1.089
+        },
+        {
+          "id": 3,
+          "label": "3",
+          "kind": "yellow",
+          "centroid": [
+            183,
+            21
+          ],
+          "bbox": [
+            158,
+            0,
+            59,
+            51
+          ],
+          "area": 2218,
+          "circularity": 0.715,
+          "solidity": 0.94,
+          "aspect_ratio": 1.157
+        },
+        {
+          "id": 4,
+          "label": "4",
+          "kind": "yellow",
+          "centroid": [
+            214,
+            39
+          ],
+          "bbox": [
+            192,
+            11,
+            43,
+            54
+          ],
+          "area": 1474,
+          "circularity": 0.644,
+          "solidity": 0.894,
+          "aspect_ratio": 1.256
+        },
+        {
+          "id": 5,
+          "label": "5",
+          "kind": "yellow",
+          "centroid": [
+            144,
+            112
+          ],
+          "bbox": [
+            119,
+            94,
+            53,
+            43
+          ],
+          "area": 1677,
+          "circularity": 0.711,
+          "solidity": 0.916,
+          "aspect_ratio": 1.233
+        },
+        {
+          "id": 6,
+          "label": "6",
+          "kind": "yellow",
+          "centroid": [
+            189,
+            62
+          ],
+          "bbox": [
+            179,
+            54,
+            21,
+            22
+          ],
+          "area": 247,
+          "circularity": 0.585,
+          "solidity": 0.829,
+          "aspect_ratio": 1.048
+        },
+        {
+          "id": 7,
+          "label": "7",
+          "kind": "yellow",
+          "centroid": [
+            128,
+            20
+          ],
+          "bbox": [
+            116,
+            9,
+            26,
+            25
+          ],
+          "area": 511,
+          "circularity": 0.78,
+          "solidity": 0.933,
+          "aspect_ratio": 1.04
+        },
+        {
+          "id": 8,
+          "label": "8",
+          "kind": "yellow",
+          "centroid": [
+            320,
+            29
+          ],
+          "bbox": [
+            301,
+            8,
+            35,
+            39
+          ],
+          "area": 833,
+          "circularity": 0.645,
+          "solidity": 0.885,
+          "aspect_ratio": 1.114
+        },
+        {
+          "id": 9,
+          "label": "9",
+          "kind": "yellow",
+          "centroid": [
+            300,
+            53
+          ],
+          "bbox": [
+            288,
+            45,
+            28,
+            19
+          ],
+          "area": 391,
+          "circularity": 0.576,
+          "solidity": 0.843,
+          "aspect_ratio": 1.474
+        },
+        {
+          "id": 10,
+          "label": "10",
+          "kind": "yellow",
+          "centroid": [
+            52,
+            80
+          ],
+          "bbox": [
+            22,
+            47,
+            71,
+            60
+          ],
+          "area": 2381,
+          "circularity": 0.408,
+          "solidity": 0.746,
+          "aspect_ratio": 1.183
+        },
+        {
+          "id": 11,
+          "label": "11",
+          "kind": "yellow",
+          "centroid": [
+            15,
+            107
+          ],
+          "bbox": [
+            7,
+            95,
+            20,
+            28
+          ],
+          "area": 315,
+          "circularity": 0.546,
+          "solidity": 0.82,
+          "aspect_ratio": 1.4
+        },
+        {
+          "id": 12,
+          "label": "12",
+          "kind": "yellow",
+          "centroid": [
+            190,
+            102
+          ],
+          "bbox": [
+            182,
+            87,
+            17,
+            30
+          ],
+          "area": 257,
+          "circularity": 0.522,
+          "solidity": 0.809,
+          "aspect_ratio": 1.765
+        },
+        {
+          "id": 13,
+          "label": "13",
+          "kind": "yellow",
+          "centroid": [
+            258,
+            94
+          ],
+          "bbox": [
+            246,
+            86,
+            24,
+            16
+          ],
+          "area": 269,
+          "circularity": 0.638,
+          "solidity": 0.883,
+          "aspect_ratio": 1.5
+        },
+        {
+          "id": 14,
+          "label": "14",
+          "kind": "yellow",
+          "centroid": [
+            226,
+            138
+          ],
+          "bbox": [
+            205,
+            115,
+            45,
+            48
+          ],
+          "area": 1548,
+          "circularity": 0.787,
+          "solidity": 0.945,
+          "aspect_ratio": 1.067
+        },
+        {
+          "id": 15,
+          "label": "15",
+          "kind": "yellow",
+          "centroid": [
+            289,
+            175
+          ],
+          "bbox": [
+            247,
+            129,
+            82,
+            84
+          ],
+          "area": 4317,
+          "circularity": 0.479,
+          "solidity": 0.852,
+          "aspect_ratio": 1.024
+        },
+        {
+          "id": 16,
+          "label": "16",
+          "kind": "yellow",
+          "centroid": [
+            382,
+            257
+          ],
+          "bbox": [
+            351,
+            230,
+            73,
+            54
+          ],
+          "area": 2624,
+          "circularity": 0.623,
+          "solidity": 0.913,
+          "aspect_ratio": 1.352
+        },
+        {
+          "id": 17,
+          "label": "17",
+          "kind": "yellow",
+          "centroid": [
+            330,
+            235
+          ],
+          "bbox": [
+            309,
+            205,
+            47,
+            58
+          ],
+          "area": 1938,
+          "circularity": 0.687,
+          "solidity": 0.918,
+          "aspect_ratio": 1.234
+        },
+        {
+          "id": 18,
+          "label": "18",
+          "kind": "yellow",
+          "centroid": [
+            287,
+            237
+          ],
+          "bbox": [
+            248,
+            207,
+            65,
+            88
+          ],
+          "area": 2106,
+          "circularity": 0.162,
+          "solidity": 0.582,
+          "aspect_ratio": 1.354
+        },
+        {
+          "id": 19,
+          "label": "19",
+          "kind": "yellow",
+          "centroid": [
+            160,
+            215
+          ],
+          "bbox": [
+            130,
+            189,
+            65,
+            64
+          ],
+          "area": 2634,
+          "circularity": 0.52,
+          "solidity": 0.796,
+          "aspect_ratio": 1.016
+        },
+        {
+          "id": 20,
+          "label": "20",
+          "kind": "yellow",
+          "centroid": [
+            221,
+            341
+          ],
+          "bbox": [
+            181,
+            323,
+            75,
+            36
+          ],
+          "area": 1645,
+          "circularity": 0.449,
+          "solidity": 0.811,
+          "aspect_ratio": 2.083
+        },
+        {
+          "id": 21,
+          "label": "21",
+          "kind": "yellow",
+          "centroid": [
+            231,
+            309
+          ],
+          "bbox": [
+            204,
+            283,
+            59,
+            54
+          ],
+          "area": 2025,
+          "circularity": 0.501,
+          "solidity": 0.8,
+          "aspect_ratio": 1.093
+        },
+        {
+          "id": 22,
+          "label": "22",
+          "kind": "yellow",
+          "centroid": [
+            180,
+            305
+          ],
+          "bbox": [
+            149,
+            271,
+            59,
+            67
+          ],
+          "area": 2843,
+          "circularity": 0.652,
+          "solidity": 0.908,
+          "aspect_ratio": 1.136
+        },
+        {
+          "id": 23,
+          "label": "23",
+          "kind": "yellow",
+          "centroid": [
+            82,
+            289
+          ],
+          "bbox": [
+            53,
+            260,
+            60,
+            60
+          ],
+          "area": 2628,
+          "circularity": 0.759,
+          "solidity": 0.939,
+          "aspect_ratio": 1.0
+        },
+        {
+          "id": 24,
+          "label": "24",
+          "kind": "yellow",
+          "centroid": [
+            120,
+            320
+          ],
+          "bbox": [
+            95,
+            285,
+            55,
+            66
+          ],
+          "area": 2066,
+          "circularity": 0.606,
+          "solidity": 0.844,
+          "aspect_ratio": 1.2
+        },
+        {
+          "id": 25,
+          "label": "25",
+          "kind": "yellow",
+          "centroid": [
+            113,
+            262
+          ],
+          "bbox": [
+            101,
+            253,
+            27,
+            24
+          ],
+          "area": 360,
+          "circularity": 0.471,
+          "solidity": 0.764,
+          "aspect_ratio": 1.125
+        }
+      ],
+      "image": "output/report_trials/color_gate.jpg"
+    },
+    {
+      "key": "aggressive_split",
+      "label": "ลดระยะห่างและขนาดสำหรับการแบ่งกลุ่ม",
+      "overrides": {
+        "min_peak_dist": 12,
+        "min_dist_val": 4.0,
+        "single_max_area": 1600
+      },
+      "count": 36,
+      "detections": [
+        {
+          "id": 1,
+          "label": "1",
+          "kind": "yellow",
+          "centroid": [
+            51,
+            7
+          ],
+          "bbox": [
+            45,
+            0,
+            16,
+            19
+          ],
+          "area": 215,
+          "circularity": 0.657,
+          "solidity": 0.895,
+          "aspect_ratio": 1.188
+        },
+        {
+          "id": 2,
+          "label": "2",
+          "kind": "yellow",
+          "centroid": [
+            149,
+            67
+          ],
+          "bbox": [
+            119,
+            39,
+            61,
+            56
+          ],
+          "area": 2486,
+          "circularity": 0.762,
+          "solidity": 0.949,
+          "aspect_ratio": 1.089
+        },
+        {
+          "id": 3,
+          "label": "3",
+          "kind": "yellow",
+          "centroid": [
+            183,
+            21
+          ],
+          "bbox": [
+            158,
+            0,
+            59,
+            51
+          ],
+          "area": 2218,
+          "circularity": 0.715,
+          "solidity": 0.94,
+          "aspect_ratio": 1.157
+        },
+        {
+          "id": 4,
+          "label": "4",
+          "kind": "yellow",
+          "centroid": [
+            214,
+            39
+          ],
+          "bbox": [
+            192,
+            11,
+            43,
+            54
+          ],
+          "area": 1474,
+          "circularity": 0.644,
+          "solidity": 0.894,
+          "aspect_ratio": 1.256
+        },
+        {
+          "id": 5,
+          "label": "5",
+          "kind": "yellow",
+          "centroid": [
+            157,
+            122
+          ],
+          "bbox": [
+            143,
+            109,
+            28,
+            28
+          ],
+          "area": 465,
+          "circularity": 0.653,
+          "solidity": 0.893,
+          "aspect_ratio": 1.0
+        },
+        {
+          "id": 6,
+          "label": "6",
+          "kind": "yellow",
+          "centroid": [
+            151,
+            105
+          ],
+          "bbox": [
+            137,
+            95,
+            35,
+            28
+          ],
+          "area": 556,
+          "circularity": 0.45,
+          "solidity": 0.744,
+          "aspect_ratio": 1.25
+        },
+        {
+          "id": 7,
+          "label": "7",
+          "kind": "yellow",
+          "centroid": [
+            130,
+            112
+          ],
+          "bbox": [
+            119,
+            94,
+            24,
+            38
+          ],
+          "area": 658,
+          "circularity": 0.599,
+          "solidity": 0.881,
+          "aspect_ratio": 1.583
+        },
+        {
+          "id": 8,
+          "label": "8",
+          "kind": "yellow",
+          "centroid": [
+            189,
+            62
+          ],
+          "bbox": [
+            179,
+            54,
+            21,
+            23
+          ],
+          "area": 252,
+          "circularity": 0.549,
+          "solidity": 0.801,
+          "aspect_ratio": 1.095
+        },
+        {
+          "id": 9,
+          "label": "9",
+          "kind": "yellow",
+          "centroid": [
+            128,
+            20
+          ],
+          "bbox": [
+            116,
+            9,
+            26,
+            25
+          ],
+          "area": 511,
+          "circularity": 0.78,
+          "solidity": 0.933,
+          "aspect_ratio": 1.04
+        },
+        {
+          "id": 10,
+          "label": "10",
+          "kind": "yellow",
+          "centroid": [
+            320,
+            29
+          ],
+          "bbox": [
+            301,
+            8,
+            35,
+            39
+          ],
+          "area": 833,
+          "circularity": 0.645,
+          "solidity": 0.885,
+          "aspect_ratio": 1.114
+        },
+        {
+          "id": 11,
+          "label": "11",
+          "kind": "yellow",
+          "centroid": [
+            300,
+            53
+          ],
+          "bbox": [
+            288,
+            45,
+            28,
+            19
+          ],
+          "area": 391,
+          "circularity": 0.576,
+          "solidity": 0.843,
+          "aspect_ratio": 1.474
+        },
+        {
+          "id": 12,
+          "label": "12",
+          "kind": "yellow",
+          "centroid": [
+            52,
+            80
+          ],
+          "bbox": [
+            22,
+            47,
+            71,
+            60
+          ],
+          "area": 2383,
+          "circularity": 0.409,
+          "solidity": 0.747,
+          "aspect_ratio": 1.183
+        },
+        {
+          "id": 13,
+          "label": "13",
+          "kind": "yellow",
+          "centroid": [
+            15,
+            107
+          ],
+          "bbox": [
+            7,
+            95,
+            20,
+            28
+          ],
+          "area": 319,
+          "circularity": 0.554,
+          "solidity": 0.822,
+          "aspect_ratio": 1.4
+        },
+        {
+          "id": 14,
+          "label": "14",
+          "kind": "yellow",
+          "centroid": [
+            258,
+            94
+          ],
+          "bbox": [
+            246,
+            81,
+            25,
+            21
+          ],
+          "area": 288,
+          "circularity": 0.492,
+          "solidity": 0.759,
+          "aspect_ratio": 1.19
+        },
+        {
+          "id": 15,
+          "label": "15",
+          "kind": "yellow",
+          "centroid": [
+            190,
+            102
+          ],
+          "bbox": [
+            182,
+            87,
+            17,
+            30
+          ],
+          "area": 258,
+          "circularity": 0.524,
+          "solidity": 0.813,
+          "aspect_ratio": 1.765
+        },
+        {
+          "id": 16,
+          "label": "16",
+          "kind": "yellow",
+          "centroid": [
+            226,
+            138
+          ],
+          "bbox": [
+            205,
+            115,
+            45,
+            48
+          ],
+          "area": 1548,
+          "circularity": 0.787,
+          "solidity": 0.945,
+          "aspect_ratio": 1.067
+        },
+        {
+          "id": 17,
+          "label": "17",
+          "kind": "yellow",
+          "centroid": [
+            294,
+            164
+          ],
+          "bbox": [
+            261,
+            129,
+            68,
+            74
+          ],
+          "area": 2535,
+          "circularity": 0.493,
+          "solidity": 0.806,
+          "aspect_ratio": 1.088
+        },
+        {
+          "id": 18,
+          "label": "18",
+          "kind": "yellow",
+          "centroid": [
+            282,
+            191
+          ],
+          "bbox": [
+            247,
+            161,
+            77,
+            52
+          ],
+          "area": 1782,
+          "circularity": 0.31,
+          "solidity": 0.705,
+          "aspect_ratio": 1.481
+        },
+        {
+          "id": 19,
+          "label": "19",
+          "kind": "yellow",
+          "centroid": [
+            378,
+            256
+          ],
+          "bbox": [
+            351,
+            230,
+            59,
+            54
+          ],
+          "area": 2345,
+          "circularity": 0.798,
+          "solidity": 0.957,
+          "aspect_ratio": 1.093
+        },
+        {
+          "id": 20,
+          "label": "20",
+          "kind": "yellow",
+          "centroid": [
+            330,
+            235
+          ],
+          "bbox": [
+            309,
+            205,
+            47,
+            58
+          ],
+          "area": 1938,
+          "circularity": 0.687,
+          "solidity": 0.918,
+          "aspect_ratio": 1.234
+        },
+        {
+          "id": 21,
+          "label": "21",
+          "kind": "yellow",
+          "centroid": [
+            290,
+            222
+          ],
+          "bbox": [
+            261,
+            207,
+            49,
+            40
+          ],
+          "area": 802,
+          "circularity": 0.374,
+          "solidity": 0.714,
+          "aspect_ratio": 1.225
+        },
+        {
+          "id": 22,
+          "label": "22",
+          "kind": "yellow",
+          "centroid": [
+            280,
+            237
+          ],
+          "bbox": [
+            248,
+            218,
+            56,
+            52
+          ],
+          "area": 908,
+          "circularity": 0.191,
+          "solidity": 0.535,
+          "aspect_ratio": 1.077
+        },
+        {
+          "id": 23,
+          "label": "23",
+          "kind": "yellow",
+          "centroid": [
+            414,
+            267
+          ],
+          "bbox": [
+            406,
+            255,
+            18,
+            23
+          ],
+          "area": 280,
+          "circularity": 0.589,
+          "solidity": 0.852,
+          "aspect_ratio": 1.278
+        },
+        {
+          "id": 24,
+          "label": "24",
+          "kind": "yellow",
+          "centroid": [
+            299,
+            273
+          ],
+          "bbox": [
+            286,
+            260,
+            27,
+            35
+          ],
+          "area": 401,
+          "circularity": 0.335,
+          "solidity": 0.676,
+          "aspect_ratio": 1.296
+        },
+        {
+          "id": 25,
+          "label": "25",
+          "kind": "yellow",
+          "centroid": [
+            368,
+            160
+          ],
+          "bbox": [
+            354,
+            152,
+            26,
+            18
+          ],
+          "area": 305,
+          "circularity": 0.672,
+          "solidity": 0.901,
+          "aspect_ratio": 1.444
+        },
+        {
+          "id": 26,
+          "label": "26",
+          "kind": "yellow",
+          "centroid": [
+            174,
+            211
+          ],
+          "bbox": [
+            156,
+            187,
+            39,
+            56
+          ],
+          "area": 1338,
+          "circularity": 0.535,
+          "solidity": 0.846,
+          "aspect_ratio": 1.436
+        },
+        {
+          "id": 27,
+          "label": "27",
+          "kind": "yellow",
+          "centroid": [
+            145,
+            205
+          ],
+          "bbox": [
+            130,
+            189,
+            29,
+            32
+          ],
+          "area": 569,
+          "circularity": 0.607,
+          "solidity": 0.888,
+          "aspect_ratio": 1.103
+        },
+        {
+          "id": 28,
+          "label": "28",
+          "kind": "yellow",
+          "centroid": [
+            142,
+            236
+          ],
+          "bbox": [
+            131,
+            223,
+            25,
+            30
+          ],
+          "area": 398,
+          "circularity": 0.566,
+          "solidity": 0.816,
+          "aspect_ratio": 1.2
+        },
+        {
+          "id": 29,
+          "label": "29",
+          "kind": "yellow",
+          "centroid": [
+            221,
+            341
+          ],
+          "bbox": [
+            181,
+            323,
+            75,
+            36
+          ],
+          "area": 1645,
+          "circularity": 0.449,
+          "solidity": 0.813,
+          "aspect_ratio": 2.083
+        },
+        {
+          "id": 30,
+          "label": "30",
+          "kind": "yellow",
+          "centroid": [
+            231,
+            309
+          ],
+          "bbox": [
+            205,
+            283,
+            58,
+            54
+          ],
+          "area": 1982,
+          "circularity": 0.503,
+          "solidity": 0.806,
+          "aspect_ratio": 1.074
+        },
+        {
+          "id": 31,
+          "label": "31",
+          "kind": "yellow",
+          "centroid": [
+            176,
+            310
+          ],
+          "bbox": [
+            149,
+            271,
+            56,
+            67
+          ],
+          "area": 2251,
+          "circularity": 0.603,
+          "solidity": 0.873,
+          "aspect_ratio": 1.196
+        },
+        {
+          "id": 32,
+          "label": "32",
+          "kind": "yellow",
+          "centroid": [
+            196,
+            288
+          ],
+          "bbox": [
+            183,
+            272,
+            25,
+            44
+          ],
+          "area": 643,
+          "circularity": 0.506,
+          "solidity": 0.86,
+          "aspect_ratio": 1.76
+        },
+        {
+          "id": 33,
+          "label": "33",
+          "kind": "yellow",
+          "centroid": [
+            82,
+            289
+          ],
+          "bbox": [
+            53,
+            260,
+            60,
+            60
+          ],
+          "area": 2628,
+          "circularity": 0.759,
+          "solidity": 0.939,
+          "aspect_ratio": 1.0
+        },
+        {
+          "id": 34,
+          "label": "34",
+          "kind": "yellow",
+          "centroid": [
+            122,
+            327
+          ],
+          "bbox": [
+            95,
+            311,
+            55,
+            40
+          ],
+          "area": 1552,
+          "circularity": 0.697,
+          "solidity": 0.931,
+          "aspect_ratio": 1.375
+        },
+        {
+          "id": 35,
+          "label": "35",
+          "kind": "yellow",
+          "centroid": [
+            115,
+            300
+          ],
+          "bbox": [
+            103,
+            285,
+            30,
+            27
+          ],
+          "area": 514,
+          "circularity": 0.622,
+          "solidity": 0.878,
+          "aspect_ratio": 1.111
+        },
+        {
+          "id": 36,
+          "label": "36",
+          "kind": "yellow",
+          "centroid": [
+            113,
+            262
+          ],
+          "bbox": [
+            101,
+            253,
+            27,
+            24
+          ],
+          "area": 360,
+          "circularity": 0.471,
+          "solidity": 0.764,
+          "aspect_ratio": 1.125
+        }
+      ],
+      "image": "output/report_trials/aggressive_split.jpg"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+# Local Python environments and caches
+**/.venv/
+**/venv/
+**/env/
+**/__pycache__/
+**/.pytest_cache/
+**/.mplcache/
+**/.ipynb_checkpoints/
+*.py[cod]
+.DS_Store
+~$*
+*.tmp
+*.log
+.env
+.env.*
+!.env.example
+
+# Reference documents belonging to others, not project deliverables
+/project/my friend report.pdf
+/HW4/DEMO report.pdf
+/HW3/doc/
+/project/digital-image-processing-skill/SKILL.md
+
+# Historical report duplicates and locally generated bundles/previews
+/project/output/archive/
+/project/output/review/
+/project/output/before_automatic_refinement/review/
+/project/output/report.html
+/project/Term_Project_Report_Narrative.*
+/project/Term_Project_Report_Submission.*
+/project/Lemon_Term_Project_Submission.zip

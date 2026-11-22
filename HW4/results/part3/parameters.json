@@ -1,0 +1,137 @@
+{
+  "noisy_flower1_horizontal": {
+    "filter": "Gaussian notch-reject (product of Gaussian high-pass notches)",
+    "image_size_MxN": [
+      694,
+      960
+    ],
+    "notch_D0": 4,
+    "detection": {
+      "protect": 12,
+      "thresh": 3.0,
+      "win": 31,
+      "nms": 9
+    },
+    "num_notch_pairs": 2,
+    "notch_centres_(du,dv)_and_conjugates": [
+      [
+        69,
+        0
+      ],
+      [
+        139,
+        0
+      ]
+    ]
+  },
+  "noisy_flower1_vertical": {
+    "filter": "Gaussian notch-reject (product of Gaussian high-pass notches)",
+    "image_size_MxN": [
+      694,
+      960
+    ],
+    "notch_D0": 4,
+    "detection": {
+      "protect": 12,
+      "thresh": 3.0,
+      "win": 31,
+      "nms": 9
+    },
+    "num_notch_pairs": 2,
+    "notch_centres_(du,dv)_and_conjugates": [
+      [
+        0,
+        96
+      ],
+      [
+        0,
+        192
+      ]
+    ]
+  },
+  "diag_noisy_animals": {
+    "filter": "Gaussian notch-reject (product of Gaussian high-pass notches)",
+    "image_size_MxN": [
+      288,
+      432
+    ],
+    "notch_D0": 3,
+    "detection": {
+      "protect": 12,
+      "thresh": 3.0,
+      "win": 31,
+      "nms": 9
+    },
+    "num_notch_pairs": 17,
+    "notch_centres_(du,dv)_and_conjugates": [
+      [
+        37,
+        28
+      ],
+      [
+        46,
+        -28
+      ],
+      [
+        56,
+        28
+      ],
+      [
+        65,
+        -28
+      ],
+      [
+        75,
+        28
+      ],
+      [
+        84,
+        -28
+      ],
+      [
+        37,
+        -97
+      ],
+      [
+        102,
+        28
+      ],
+      [
+        111,
+        -28
+      ],
+      [
+        121,
+        28
+      ],
+      [
+        37,
+        -126
+      ],
+      [
+        130,
+        -28
+      ],
+      [
+        139,
+        28
+      ],
+      [
+        37,
+        153
+      ],
+      [
+        37,
+        -154
+      ],
+      [
+        37,
+        181
+      ],
+      [
+        65,
+        -181
+      ]
+    ]
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "image": "lemon_tree3_6a924bf555b84.jpg",
+  "method": "dip_hsi_watershed",
+  "inspection": {
+    "rows_M": 438,
+    "cols_N": 780,
+    "channels": 3,
+    "dtype": "uint8",
+    "bits_per_channel_k": 8,
+    "gray_levels_L": 256,
+    "storage_bits_b": 8199360,
+    "min_level": 0.0,
+    "max_level": 255.0,
+    "dynamic_range": 255.0,
+    "mean_intensity": 71.35038539593334,
+    "std_intensity": 70.04999989795877
+  },
+  "count": 14,
+  "n_yellow": 14,
+  "n_green": 0,
+  "default_count": 42,
+  "ground_truth": null,
+  "raw_peaks": 32,
+  "watershed_regions": 30,
+  "n_rejected": 16,
+  "params": {
+    "smooth_k": 5,
+    "gamma": 0.65,
+    "h_min_deg": 20.0,
+    "h_max_deg": 46.5,
+    "s_min": 0.62,
+    "s_glare_min": 0.15,
+    "i_min": 0.2,
+    "rb_diff": 45.0,
+    "gb_diff": 25.0,
+    "rg_ratio": 1.22,
+    "open_k": 5,
+    "close_k": 9,
+    "max_hole_fill_parent": 18000,
+    "min_peak_dist": 22,
+    "min_dist_val": 9.0,
+    "single_max_area": 5100,
+    "sobel_split_thresh": 75.0,
+    "frag_gap": 20,
+    "frag_circ": 0.75,
+    "frag_fill": 0.46,
+    "frag_max": 1.15,
+    "s_shadow_min": 0.0,
+    "h_shadow_max_deg": 58.0,
+    "i_shadow_min": 0.16,
+    "rg_shadow_ratio": 0.98,
+    "small_min_area": 130,
+    "small_min_circularity": 0.42,
+    "small_min_solidity": 0.75,
+    "small_max_aspect": 1.4,
+    "min_area": 240,
+    "max_area": 25000,
+    "min_circularity": 0.14,
+    "min_solidity": 0.45,
+    "max_aspect": 3.0,
+    "recover_occluded_lobes": false,
+    "small_shading_max_area": 0,
+    "small_shading_min_correlation": -0.1,
+    "bright_fragment_min_area": 0,
+    "bright_fragment_intensity": 130,
+    "number_top_to_bottom": false,
+    "detect_green_fruit": true,
+    "frag_ref_area": 3500
+  },
+  "detections": [
+    {
+      "id": 1,
+      "label": "1",
+      "kind": "yellow",
+      "centroid": [
+        126,
+        4
+      ],
+      "bbox": [
+        112,
+        0,
+        28,
+        11
+      ],
+      "area": 258,
+      "circularity": 0.536,
+      "solidity": 0.898,
+      "aspect_ratio": 2.545,
+      "shading_correlation": null,
+      "recovered_bright_fragment": false
+    },
+    {
+      "id": 2,
+      "label": "2",
+      "kind": "yellow",
+      "centroid": [
+        532,
+        73
+      ],
+      "bbox": [
+        495,
+        22,
+        78,
+        96
+      ],
+      "area": 4863,
+      "circularity": 0.421,
+      "solidity": 0.829,
+      "aspect_ratio": 1.231,
+      "shading_correlation": null,
+      "recovered_bright_fragment": false
+    },
+    {
+      "id": 3,
+      "label": "3",
+      "kind": "yellow",
+      "centroid": [
+        292,
+        42
+      ],
+      "bbox": [
+        283,
+        35,
+        19,
+        18
+      ],
+      "area": 138,
+      "circularity": 0.446,
+      "solidity": 0.78,
+      "aspect_ratio": 1.056,
+      "shading_correlation": null,
+      "recovered_bright_fragment": false
+    },
+    {
+      "id": 4,
+      "label": "4",
+      "kind": "yellow",
+      "centroid": [
+        226,
+        85
+      ],
+      "bbox": [
+        210,
+        61,
+        32,
+        53
+      ],
+      "area": 994,
+      "circularity": 0.518,
+      "solidity": 0.801,
+      "aspect_ratio": 1.656,
+      "shading_correlation": null,
+      "recovered_bright_fragment": false
+    },
+    {
+      "id": 5,
+      "label": "5",
+      "kind": "yellow",
+      "centroid": [
+        315,
+        72
+      ],
+      "bbox": [
+        307,
+        61,
+        20,
+        25
+      ],
+      "area": 284,
+      "circularity": 0.545,
+      "solidity": 0.804,
+      "aspect_ratio": 1.25,
+      "shading_correlation": null,
+      "recovered_bright_fragment": false
+    },
+    {
+      "id": 6,
+      "label": "6",
+      "kind": "yellow",
+      "centroid": [
+        637,
+        141
+      ],
+      "bbox": [
+        584,
+        95,
+        107,
+        94
+      ],
+      "area": 7596,
+      "circularity": 0.856,
+      "solidity": 0.98,
+      "aspect_ratio": 1.138,
+      "shading_correlation": null,
+      "recovered_bright_fragment": false
+    },
+    {
+      "id": 7,
+      "label": "7",
+      "kind": "yellow",
+      "centroid": [
+        411,
+        196
+      ],
+      "bbox": [
+        374,
+        160,
+        75,
+        75
+      ],
+      "area": 4374,
+      "circularity": 0.847,
+      "solidity": 0.976,
+      "aspect_ratio": 1.0,
+      "shading_correlation": null,
+      "recovered_bright_fragment": false
+    },
+    {
+      "id": 8,
+      "label": "8",
+      "kind": "yellow",
+      "centroid": [
+        217,
+        243
+      ],
+      "bbox": [
+        178,
+        197,
+        72,
+        106
+      ],
+      "area": 3406,
+      "circularity": 0.236,
+      "solidity": 0.61,
+      "aspect_ratio": 1.472,
+      "shading_correlation": null,
+      "recovered_bright_fragment": false
+    },
+    {
+      "id": 9,
+      "label": "9",
+      "kind": "yellow",
+      "centroid": [
+        157,
+        287
+      ],
+      "bbox": [
+        133,
+        242,
+        46,
+        74
+      ],
+      "area": 1680,
+      "circularity": 0.436,
+      "solidity": 0.699,
+      "aspect_ratio": 1.609,
+      "shading_correlation": null,
+      "recovered_bright_fragment": false
+    },
+    {
+      "id": 10,
+      "label": "10",
+      "kind": "yellow",
+      "centroid": [
+        584,
+        274
+      ],
+      "bbox": [
+        553,
+        241,
+        65,
+        69
+      ],
+      "area": 3609,
+      "circularity": 0.854,
+      "solidity": 0.972,
+      "aspect_ratio": 1.062,
+      "shading_correlation": null,
+      "recovered_bright_fragment": false
+    },
+    {
+      "id": 11,
+      "label": "11",
+      "kind": "yellow",
+      "centroid": [
+        442,
+        380
+      ],
+      "bbox": [
+        405,
+        343,
+        76,
+        71
+      ],
+      "area": 3398,
+      "circularity": 0.55,
+      "solidity": 0.829,
+      "aspect_ratio": 1.07,
+      "shading_correlation": null,
+      "recovered_bright_fragment": false
+    },
+    {
+      "id": 12,
+      "label": "12",
+      "kind": "yellow",
+      "centroid": [
+        438,
+        342
+      ],
+      "bbox": [
+        406,
+        315,
+        62,
+        47
+      ],
+      "area": 1753,
+      "circularity": 0.572,
+      "solidity": 0.85,
+      "aspect_ratio": 1.319,
+      "shading_correlation": null,
+      "recovered_bright_fragment": false
+    },
+    {
+      "id": 13,
+      "label": "13",
+      "kind": "yellow",
+      "centroid": [
+        372,
+        355
+      ],
+      "bbox": [
+        329,
+        302,
+        92,
+        97
+      ],
+      "area": 5329,
+      "circularity": 0.591,
+      "solidity": 0.863,
+      "aspect_ratio": 1.054,
+      "shading_correlation": null,
+      "recovered_bright_fragment": false
+    },
+    {
+      "id": 14,
+      "label": "14",
+      "kind": "yellow",
+      "centroid": [
+        204,
+        376
+      ],
+      "bbox": [
+        156,
+        331,
+        88,
+        103
+      ],
+      "area": 5085,
+      "circularity": 0.279,
+      "solidity": 0.741,
+      "aspect_ratio": 1.17,
+      "shading_correlation": null,
+      "recovered_bright_fragment": false
+    }
+  ]
+}

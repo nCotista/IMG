@@ -1,0 +1,92 @@
+[
+  {
+    "image": "lemon_tree2_6a924be2db8e0.jpg",
+    "image_sha256": "d058bdeeebb41d129efddff4b58c401a516ef8c47c9493dd7d3b09a7e1c48100",
+    "metrics_sha256": "389af4922e6203312e9be1586be50a9ebea41f5e992462ef15c175a5af1fec12",
+    "automatic_count": 26,
+    "cases": [
+      {
+        "source_id": 19,
+        "action": "reject",
+        "points": [
+          [
+            368,
+            160
+          ]
+        ],
+        "expected": "Reviewed leaf must not be counted",
+        "automatic_ids": [
+          0
+        ],
+        "passed": true
+      },
+      {
+        "source_id": 26,
+        "action": "reject",
+        "points": [
+          [
+            113,
+            262
+          ]
+        ],
+        "expected": "Reviewed leaf must not be counted",
+        "automatic_ids": [
+          0
+        ],
+        "passed": true
+      },
+      {
+        "source_id": 15,
+        "action": "split",
+        "points": [
+          [
+            296,
+            180
+          ],
+          [
+            276,
+            141
+          ]
+        ],
+        "expected": "Reference fruit must have separate automatic instances",
+        "automatic_ids": [
+          16,
+          15
+        ],
+        "passed": true
+      },
+      {
+        "source_id": 22,
+        "action": "add",
+        "points": [
+          [
+            231,
+            309
+          ],
+          [
+            235,
+            253
+          ]
+        ],
+        "expected": "Reference fruit must have separate automatic instances",
+        "automatic_ids": [
+          24,
+          20
+        ],
+        "passed": true
+      }
+    ],
+    "all_reference_cases_passed": true,
+    "brightness_stress": [
+      {
+        "brightness_multiplier": 0.9,
+        "count": 25
+      },
+      {
+        "brightness_multiplier": 1.1,
+        "count": 28
+      }
+    ],
+    "scope": "Development-image checks for four user-identified errors; not an independent accuracy estimate."
+  }
+]

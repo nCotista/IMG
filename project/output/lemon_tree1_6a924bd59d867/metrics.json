@@ -1,0 +1,218 @@
+{
+  "image": "lemon_tree1_6a924bd59d867.jpg",
+  "method": "dip_hsi_watershed",
+  "inspection": {
+    "rows_M": 408,
+    "cols_N": 612,
+    "channels": 3,
+    "dtype": "uint8",
+    "bits_per_channel_k": 8,
+    "gray_levels_L": 256,
+    "storage_bits_b": 5992704,
+    "min_level": 0.0,
+    "max_level": 255.0,
+    "dynamic_range": 255.0,
+    "mean_intensity": 87.03346736298005,
+    "std_intensity": 62.62134634862775
+  },
+  "count": 7,
+  "n_yellow": 6,
+  "n_green": 1,
+  "default_count": 7,
+  "ground_truth": null,
+  "raw_peaks": 15,
+  "watershed_regions": 15,
+  "n_rejected": 8,
+  "params": {
+    "smooth_k": 5,
+    "gamma": 0.75,
+    "h_min_deg": 22.0,
+    "h_max_deg": 58.0,
+    "s_min": 0.35,
+    "s_glare_min": 0.14,
+    "i_min": 0.25,
+    "rb_diff": 40.0,
+    "gb_diff": 30.0,
+    "rg_ratio": 0.92,
+    "open_k": 5,
+    "close_k": 7,
+    "max_hole_fill_parent": 25000,
+    "min_peak_dist": 32,
+    "min_dist_val": 16.0,
+    "single_max_area": 12000,
+    "sobel_split_thresh": 85.0,
+    "frag_gap": 0,
+    "frag_circ": 0.72,
+    "frag_fill": 0.65,
+    "frag_max": 1.15,
+    "s_shadow_min": 0.0,
+    "h_shadow_max_deg": 58.0,
+    "i_shadow_min": 0.16,
+    "rg_shadow_ratio": 0.98,
+    "small_min_area": 0,
+    "small_min_circularity": 0.45,
+    "small_min_solidity": 0.78,
+    "small_max_aspect": 2.0,
+    "min_area": 900,
+    "max_area": 50000,
+    "min_circularity": 0.22,
+    "min_solidity": 0.6,
+    "max_aspect": 2.2,
+    "recover_occluded_lobes": false,
+    "small_shading_max_area": 0,
+    "small_shading_min_correlation": -0.1,
+    "bright_fragment_min_area": 0,
+    "bright_fragment_intensity": 130,
+    "number_top_to_bottom": false,
+    "detect_green_fruit": true
+  },
+  "detections": [
+    {
+      "id": 1,
+      "label": "1",
+      "kind": "yellow",
+      "centroid": [
+        443,
+        82
+      ],
+      "bbox": [
+        376,
+        34,
+        133,
+        116
+      ],
+      "area": 8948,
+      "circularity": 0.647,
+      "solidity": 0.9,
+      "aspect_ratio": 1.147,
+      "shading_correlation": null,
+      "recovered_bright_fragment": false
+    },
+    {
+      "id": 2,
+      "label": "2",
+      "kind": "yellow",
+      "centroid": [
+        526,
+        124
+      ],
+      "bbox": [
+        474,
+        84,
+        98,
+        77
+      ],
+      "area": 5413,
+      "circularity": 0.717,
+      "solidity": 0.911,
+      "aspect_ratio": 1.273,
+      "shading_correlation": null,
+      "recovered_bright_fragment": false
+    },
+    {
+      "id": 3,
+      "label": "3",
+      "kind": "yellow",
+      "centroid": [
+        207,
+        283
+      ],
+      "bbox": [
+        154,
+        215,
+        110,
+        142
+      ],
+      "area": 11093,
+      "circularity": 0.835,
+      "solidity": 0.968,
+      "aspect_ratio": 1.291,
+      "shading_correlation": null,
+      "recovered_bright_fragment": false
+    },
+    {
+      "id": 4,
+      "label": "4",
+      "kind": "yellow",
+      "centroid": [
+        334,
+        235
+      ],
+      "bbox": [
+        273,
+        167,
+        125,
+        140
+      ],
+      "area": 12396,
+      "circularity": 0.658,
+      "solidity": 0.912,
+      "aspect_ratio": 1.12,
+      "shading_correlation": null,
+      "recovered_bright_fragment": false
+    },
+    {
+      "id": 5,
+      "label": "5",
+      "kind": "yellow",
+      "centroid": [
+        239,
+        209
+      ],
+      "bbox": [
+        199,
+        165,
+        75,
+        82
+      ],
+      "area": 3576,
+      "circularity": 0.627,
+      "solidity": 0.86,
+      "aspect_ratio": 1.093,
+      "shading_correlation": null,
+      "recovered_bright_fragment": false
+    },
+    {
+      "id": 6,
+      "label": "6G",
+      "kind": "green",
+      "centroid": [
+        257,
+        379
+      ],
+      "bbox": [
+        219,
+        345,
+        77,
+        63
+      ],
+      "area": 4003,
+      "circularity": 0.831,
+      "solidity": 0.989,
+      "aspect_ratio": 1.222,
+      "shading_correlation": null,
+      "recovered_bright_fragment": false
+    },
+    {
+      "id": 7,
+      "label": "7",
+      "kind": "yellow",
+      "centroid": [
+        138,
+        366
+      ],
+      "bbox": [
+        105,
+        347,
+        61,
+        36
+      ],
+      "area": 1385,
+      "circularity": 0.502,
+      "solidity": 0.77,
+      "aspect_ratio": 1.694,
+      "shading_correlation": null,
+      "recovered_bright_fragment": false
+    }
+  ]
+}

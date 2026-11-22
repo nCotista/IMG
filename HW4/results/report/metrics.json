@@ -1,0 +1,308 @@
+{
+ "parts_1_2": {
+  "flower1": {
+   "original": {
+    "lap_var": 5578.69
+   },
+   "ideal_lowpass_r10": {
+    "ac_energy_kept_%": 68.65,
+    "lap_var": 0.06,
+    "psnr_dB": 18.23
+   },
+   "ideal_lowpass_r50": {
+    "ac_energy_kept_%": 81.66,
+    "lap_var": 2.49,
+    "psnr_dB": 20.56
+   },
+   "ideal_lowpass_r100": {
+    "ac_energy_kept_%": 84.91,
+    "lap_var": 20.14,
+    "psnr_dB": 21.4
+   },
+   "ideal_highpass_r10": {
+    "ac_energy_kept_%": 31.35,
+    "lap_var": 5578.74,
+    "mean_abs_response": 24.38
+   },
+   "ideal_highpass_r50": {
+    "ac_energy_kept_%": 18.34,
+    "lap_var": 5578.67,
+    "mean_abs_response": 16.76
+   },
+   "ideal_highpass_r100": {
+    "ac_energy_kept_%": 15.09,
+    "lap_var": 5568.45,
+    "mean_abs_response": 14.35
+   },
+   "gaussian_lowpass_D010": {
+    "ac_energy_kept_%": 63.96,
+    "lap_var": 0.08,
+    "psnr_dB": 18.89
+   },
+   "gaussian_lowpass_D050": {
+    "ac_energy_kept_%": 79.51,
+    "lap_var": 3.9,
+    "psnr_dB": 21.03
+   },
+   "gaussian_lowpass_D0100": {
+    "ac_energy_kept_%": 83.49,
+    "lap_var": 40.4,
+    "psnr_dB": 22.34
+   },
+   "gaussian_highpass_D010": {
+    "ac_energy_kept_%": 26.91,
+    "lap_var": 5578.69,
+    "mean_abs_response": 22.36
+   },
+   "gaussian_highpass_D050": {
+    "ac_energy_kept_%": 16.44,
+    "lap_var": 5566.45,
+    "mean_abs_response": 15.42
+   },
+   "gaussian_highpass_D0100": {
+    "ac_energy_kept_%": 12.15,
+    "lap_var": 5312.73,
+    "mean_abs_response": 12.59
+   }
+  },
+  "animals": {
+   "original": {
+    "lap_var": 1483.66
+   },
+   "ideal_lowpass_r10": {
+    "ac_energy_kept_%": 64.4,
+    "lap_var": 3.28,
+    "psnr_dB": 18.18
+   },
+   "ideal_lowpass_r50": {
+    "ac_energy_kept_%": 95.45,
+    "lap_var": 308.03,
+    "psnr_dB": 27.12
+   },
+   "ideal_lowpass_r100": {
+    "ac_energy_kept_%": 99.31,
+    "lap_var": 1029.7,
+    "psnr_dB": 35.24
+   },
+   "ideal_highpass_r10": {
+    "ac_energy_kept_%": 35.6,
+    "lap_var": 1483.07,
+    "mean_abs_response": 23.56
+   },
+   "ideal_highpass_r50": {
+    "ac_energy_kept_%": 4.55,
+    "lap_var": 1293.2,
+    "mean_abs_response": 7.3
+   },
+   "ideal_highpass_r100": {
+    "ac_energy_kept_%": 0.69,
+    "lap_var": 479.68,
+    "mean_abs_response": 2.56
+   },
+   "gaussian_lowpass_D010": {
+    "ac_energy_kept_%": 56.51,
+    "lap_var": 6.36,
+    "psnr_dB": 19.71
+   },
+   "gaussian_lowpass_D050": {
+    "ac_energy_kept_%": 90.13,
+    "lap_var": 268.62,
+    "psnr_dB": 29.6
+   },
+   "gaussian_lowpass_D0100": {
+    "ac_energy_kept_%": 96.33,
+    "lap_var": 767.06,
+    "psnr_dB": 37.42
+   },
+   "gaussian_highpass_D010": {
+    "ac_energy_kept_%": 25.03,
+    "lap_var": 1471.52,
+    "mean_abs_response": 19.28
+   },
+   "gaussian_highpass_D050": {
+    "ac_energy_kept_%": 2.55,
+    "lap_var": 801.14,
+    "mean_abs_response": 5.27
+   },
+   "gaussian_highpass_D0100": {
+    "ac_energy_kept_%": 0.41,
+    "lap_var": 189.09,
+    "mean_abs_response": 2.02
+   }
+  }
+ },
+ "ringing": {
+  "Ideal LPF r=50": {
+   "kernel_min_over_max": -0.1332
+  },
+  "Gaussian LPF D0=50": {
+   "kernel_min_over_max": -0.0
+  }
+ },
+ "part3": {
+  "noisy_flower1_horizontal": {
+   "peaks": [
+    [
+     69,
+     0
+    ],
+    [
+     139,
+     0
+    ]
+   ],
+   "rows": {
+    "ideal": {
+     "noise_energy_left_%": 4.54,
+     "image_ac_energy_kept_%": 73.85
+    },
+    "butterworth": {
+     "noise_energy_left_%": 3.69,
+     "image_ac_energy_kept_%": 73.56
+    },
+    "gaussian": {
+     "noise_energy_left_%": 2.68,
+     "image_ac_energy_kept_%": 73.27
+    }
+   }
+  },
+  "noisy_flower1_vertical": {
+   "peaks": [
+    [
+     0,
+     96
+    ],
+    [
+     0,
+     192
+    ]
+   ],
+   "rows": {
+    "ideal": {
+     "noise_energy_left_%": 2.26,
+     "image_ac_energy_kept_%": 72.88
+    },
+    "butterworth": {
+     "noise_energy_left_%": 1.52,
+     "image_ac_energy_kept_%": 72.65
+    },
+    "gaussian": {
+     "noise_energy_left_%": 1.07,
+     "image_ac_energy_kept_%": 72.51
+    }
+   }
+  },
+  "diag_noisy_animals": {
+   "peaks": [
+    [
+     37,
+     28
+    ],
+    [
+     46,
+     -28
+    ],
+    [
+     56,
+     28
+    ],
+    [
+     65,
+     -28
+    ],
+    [
+     75,
+     28
+    ],
+    [
+     84,
+     -28
+    ],
+    [
+     37,
+     -97
+    ],
+    [
+     102,
+     28
+    ],
+    [
+     111,
+     -28
+    ],
+    [
+     121,
+     28
+    ],
+    [
+     37,
+     -126
+    ],
+    [
+     130,
+     -28
+    ],
+    [
+     139,
+     28
+    ],
+    [
+     37,
+     153
+    ],
+    [
+     37,
+     -154
+    ],
+    [
+     37,
+     181
+    ],
+    [
+     65,
+     -181
+    ]
+   ],
+   "rows": {
+    "ideal": {
+     "noise_energy_left_%": 2.03,
+     "image_ac_energy_kept_%": 74.56
+    },
+    "butterworth": {
+     "noise_energy_left_%": 1.77,
+     "image_ac_energy_kept_%": 74.43
+    },
+    "gaussian": {
+     "noise_energy_left_%": 1.31,
+     "image_ac_energy_kept_%": 74.32
+    }
+   }
+  }
+ },
+ "part3_correlation": {
+  "noisy_flower1_horizontal": {
+   "noisy input (no filter)": 0.8186,
+   "Ideal notch, D0=4": 0.9491,
+   "Butterworth notch n=2, D0=4": 0.9509,
+   "Gaussian notch, D0=4  (chosen)": 0.9528,
+   "Gaussian band-reject C0=69, W=8": 0.9462,
+   "Gaussian low-pass D0=41": 0.881
+  },
+  "noisy_flower1_vertical": {
+   "noisy input (no filter)": 0.8181,
+   "Ideal notch, D0=4": 0.9576,
+   "Butterworth notch n=2, D0=4": 0.9591,
+   "Gaussian notch, D0=4  (chosen)": 0.9599,
+   "Gaussian band-reject C0=96, W=8": 0.9617,
+   "Gaussian low-pass D0=58": 0.8905
+  },
+  "diag_noisy_animals": {
+   "noisy input (no filter)": 0.688,
+   "Ideal notch, D0=3": 0.8072,
+   "Butterworth notch n=2, D0=3": 0.8078,
+   "Gaussian notch, D0=3  (chosen)": 0.8082,
+   "Gaussian band-reject C0=46, W=8": 0.7911,
+   "Gaussian low-pass D0=28": 0.8547
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "noisy_flower1_horizontal": {
+    "noisy input (no filter)": 0.8186,
+    "Ideal notch, D0=4": 0.9491,
+    "Butterworth notch n=2, D0=4": 0.9509,
+    "Gaussian notch, D0=4  (chosen)": 0.9528,
+    "Gaussian band-reject C0=69, W=8": 0.9462,
+    "Gaussian low-pass D0=41": 0.881
+  },
+  "noisy_flower1_vertical": {
+    "noisy input (no filter)": 0.8181,
+    "Ideal notch, D0=4": 0.9576,
+    "Butterworth notch n=2, D0=4": 0.9591,
+    "Gaussian notch, D0=4  (chosen)": 0.9599,
+    "Gaussian band-reject C0=96, W=8": 0.9617,
+    "Gaussian low-pass D0=58": 0.8905
+  },
+  "diag_noisy_animals": {
+    "noisy input (no filter)": 0.688,
+    "Ideal notch, D0=3": 0.8072,
+    "Butterworth notch n=2, D0=3": 0.8078,
+    "Gaussian notch, D0=3  (chosen)": 0.8082,
+    "Gaussian band-reject C0=46, W=8": 0.7911,
+    "Gaussian low-pass D0=28": 0.8547
+  }
+}
